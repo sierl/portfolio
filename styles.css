@@ -226,6 +226,9 @@ section{ padding:56px 0; border-top:1px solid var(--line); }
 }
 .proj-image:hover{ border-color:var(--amber-dim); color:var(--amber-dim); }
 .proj-image span{ font-family:var(--mono); font-size:11.5px; text-align:center; padding:0 12px; }
+.proj-image picture{
+  width:100%; height:100%; display:block;
+}
 .proj-image img{
   width:100%; height:100%; object-fit:cover;
   display:block; border:none;
